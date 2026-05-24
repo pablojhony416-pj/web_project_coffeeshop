@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="author" content="Pablo Jhony Lourenço de Assis " />
-    <meta name="description" content="uma Biblioteca " />
-    <meta name="keywords" content="projeto,web,html,css,design,portfolio" />
+    <meta name="author" content="Pablo Jhony Lourenço de Assis" />
+    <meta name="description" content="Biblioteca Triple Peaks" />
+    <meta name="keywords" content="projeto,web,html,css,design" />
 
     <link rel="shortcut icon" href="./favicon.ico" />
     <link rel="stylesheet" href="./vendor/normalize.css" />
@@ -17,16 +17,95 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Serif:ital@1&display=swap"
     />
+
     <title>Biblioteca triple peaks</title>
   </head>
+
   <body>
     <div class="page">
-      <header class="header"></header>
+      <header class="header">
+        <nav class="nav">
+          <img
+            src="./images/logo_coffeeshop_dark.svg"
+            alt="Logotipo da Biblioteca Triple Peaks"
+            class="nav__logo"
+          />
+
+          <ul class="nav__links">
+            <li><a href="#staff" class="nav__link">Receitas</a></li>
+            <li><a href="#events" class="nav__link">Reservar uma mesa</a></li>
+            <li><a href="#footer" class="nav__link">Contatos</a></li>
+          </ul>
+        </nav>
+
+        <h1 class="header__title">
+          <span class="header__title-accent">Café especial</span>
+          <span class="header__title-break"> </span>
+          <span class="header__title-main">na biblioteca Triple Peaks</span>
+        </h1>
+
+        <p class="header__description">
+          Esta é nossa zona de estudo! Temos o café para energizar você e você e
+          vibrações aconchegantes para soltar a criatividade.
+        </p>
+
+        <img
+          src="./images/inside_coffee_shop.png"
+          alt="Café"
+          class="header__image"
+        />
+
+        <div class="header__footer">
+          <p class="header__address">
+            200 Success Avenue, a cidade de Triple Peaks
+          </p>
+
+          <h3 class="header__hours-heading">Horários</h3>
+          <ul class="header__hours-list">
+            <li class="header__hours-item">Segunda a sexta (10:00 – 19:00)</li>
+            <li class="header__hours-item">Sábado a domingo (11:00 – 18:00)</li>
+          </ul>
+        </div>
+      </header>
+
       <main class="content">
-        <section class="recipes"></section>
-        <section class="reservation"></section>
+        <section class="recipes" id="staff">
+          <h2 class="recipes__title">Receitas</h2>
+          <p class="recipes__subtitle">
+            Confira algumas receitas que coletamos para seu lanchinho caseiro:
+          </p>
+
+          <div class="recipes__videos">
+            <article class="video-item">
+              <iframe
+                class="video-item__iframe"
+                src="https://www.youtube.com/embed/j6VlT_jUVPc"
+                title="Receita Aeropress"
+                loading="lazy"
+              ></iframe>
+              <p class="video-item__caption">Receita Aeropress</p>
+              <p class="video-item__duration">~5 min</p>
+            </article>
+
+            <article class="video-item">
+              <iframe
+                class="video-item__iframe"
+                src="https://www.youtube.com/embed/st571DYYTR8"
+                title="Receita Prensa Francesa"
+                loading="lazy"
+              ></iframe>
+              <p class="video-item__caption">Receita Prensa Francesa</p>
+              <p class="video-item__duration">~15 min</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="reservation" id="events"></section>
       </main>
-      <footer class="footer"></footer>
+
+      <footer class="footer" id="footer">
+        <p class="footer__copyright">© 2024 Pablo Jhony Lourenço de Assis.</p>
+      </footer>
     </div>
   </body>
 </html>

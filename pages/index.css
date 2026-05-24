@@ -1,29 +1,204 @@
 .page {
-  min-width: 1100px;
-  max-width: 1600px;
+  width: 1100px;
   margin: 0 auto;
-
-  font-family: "Inter", "Arial", sans-serif;
+  font-family: "Inter", Arial, sans-serif;
   font-size: 16px;
   line-height: 20px;
+  background-color: #ffffff;
+  color: #000000;
 }
-.container {
-}
+
 .header {
-  display: flex;
-  flex-direction: column;
+  background-color: #ffffff;
+  background-image: url("../images/background_header.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  position: relative;
   height: 100vh;
   min-height: 720px;
   max-height: 800px;
   padding: 30px 80px 40px;
-  position: relative;
   box-sizing: border-box;
 }
+
 .nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  list-style: 0;
+  gap: 24px;
+  margin-bottom: 20px;
+}
+
+.nav__logo {
+  width: 80px;
+  height: 58px;
+}
+
+.nav__links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
   padding: 0;
+  margin: 0;
+}
+
+.nav__link {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.header__title {
+  margin: 0;
+  position: relative;
+  font-weight: 500;
+  font-size: 58px;
+  line-height: 72px;
+  letter-spacing: -1px;
+  max-width: 709px;
+}
+
+.header__title-accent {
+  display: inline-block;
+  font-family: "Noto Serif", "Times New Roman", serif;
+  font-style: italic;
+  font-weight: normal;
+  font-size: 58px;
+  line-height: 72px;
+  color: #2f80ed;
+}
+
+.header__title-main {
+  display: block;
+  margin-top: 0;
+}
+
+.header__description {
+  margin: 30px 0 0;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  color: #000000;
+  max-width: 683px;
+}
+
+.header__image {
+  position: absolute;
+  left: 80px;
+  top: 110px;
+  max-width: 620px;
+}
+
+.header__footer {
+  position: absolute;
+  right: 80px;
+  bottom: 52px;
+  max-width: 680px;
+  z-index: 2;
+}
+
+.header__address {
+  margin: 0;
+  color: #6f6f6f;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+.header__hours-heading {
+  margin: 18px 0 10px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #838383;
+}
+
+.header__hours-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.header__hours-item {
+  margin: 0;
+  color: #6f6f6f;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.recipes {
+  background-color: #0a2850;
+  background-image: url("../images/background_recipes.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  padding: 80px 0 140px;
+  color: #ffffff;
+}
+
+.recipes__title {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 44px;
+  line-height: 52px;
+  font-weight: 500;
+  text-align: center;
+  margin: 0;
+}
+
+.recipes__subtitle {
+  text-align: center;
+  margin: 32px auto 0;
+  max-width: 700px;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+}
+
+.recipes__videos {
+  margin: 60px auto 0;
+  max-width: 580px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.video-item__iframe {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 16 / 9;
+  border: none;
+  display: block;
+}
+
+.video-item__caption {
+  margin: 18px 0 0;
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 500;
+}
+
+.video-item__duration {
+  margin: 0;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #838383;
+}
+
+.reservation {
+  min-height: 200px;
+}
+
+.footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px;
+}
+
+.footer__copyright {
   margin: 0;
 }
