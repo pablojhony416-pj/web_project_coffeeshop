@@ -1,6 +1,6 @@
 .page {
-  min-width: 1440px;
-  max-width: 720px;
+  min-width: 1100px;
+  max-width: 1600px;
   width: 1100px;
   margin: 0 auto;
   font-family: "Inter", Arial, sans-serif;
@@ -141,7 +141,6 @@
   font-weight: 500;
 }
 
-/* Address paragraphs in header */
 .header__paragraph {
   margin: 0;
   color: #6f6f6f;
@@ -151,10 +150,11 @@
 }
 
 .header__hours-heading {
-  margin: 18px 0 10px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
   font-size: 16px;
   line-height: 20px;
-  font-weight: 500;
   color: #838383;
 }
 
